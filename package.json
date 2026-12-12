@@ -1,0 +1,17 @@
+{
+  "name": "event-ticket-booking",
+  "private": true,
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w server && npm run build -w client",
+    "test": "npm run test -w server",
+    "test:coverage": "npm run test:coverage -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

@@ -1,0 +1,14 @@
+node_modules/
+**/dist/
+**/coverage/
+server/data/
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+client/.vite/
+*.tsbuildinfo
+playwright-report/
+test-results/
