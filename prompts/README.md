@@ -1,5 +1,5 @@
 # Copilot session export
 
-The assessment requires the complete, unedited AI conversation history. The coding environment does not expose a safe raw transcript-export operation, so no conversation has been reconstructed or edited here.
+The complete Copilot session export is included in `Prompts.json`. It preserves the export's JSON structure and conversation history, with only assessment-permitted redactions of credentials, personal email addresses, and local paths.
 
-Before submitting, export this assessment’s complete Copilot session from VS Code in the format Copilot provides and place the exported file in this directory unchanged. Include every AI session used for the assessment. Do not include secrets; redact credentials, personal information, and local paths only as permitted by the assessment.
+The unredacted export is retained privately outside this repository and is not included in the public submission.

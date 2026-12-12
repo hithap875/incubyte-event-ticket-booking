@@ -103,7 +103,7 @@ I used GitHub Copilot in VS Code (Copilot SDK) during this assessment. I asked i
 
 AI assistance accelerated the initial implementation and made it easier to cover edge cases such as duplicate event codes, seat restoration, and cancelling after an event starts. The tests and explicit API rules kept the work verifiable; generated changes still needed review and iteration.
 
-The assessment also requires the unedited AI chat history in `prompts/`. This environment does not provide a safe raw-transcript export through the coding tools, so the session must be exported from Copilot and placed in that folder before final submission. See [`prompts/README.md`](./prompts/README.md); do not submit an edited or reconstructed transcript.
+The assessment also requires the AI chat history in `prompts/`. The complete Copilot session export is included as `prompts/Prompts.json`, with only assessment-permitted redactions of credentials, personal email addresses, and local paths. The unredacted export is retained privately outside this repository. See [`prompts/README.md`](./prompts/README.md).
 
 ## Project layout
 
@@ -112,5 +112,5 @@ client/       React, Vite, Tailwind CSS, and the responsive SPA
 server/       Express API, SQLite schema, seed script, and integration tests
 reports/      Recorded test and coverage results
 docs/         Screenshots for the README
-prompts/      Original, unedited Copilot session export (add before submission)
+prompts/      Copilot session export with assessment-permitted redactions
 ```
