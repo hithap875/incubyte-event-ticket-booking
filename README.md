@@ -11,6 +11,10 @@ Elsewhere is a responsive event-discovery and ticket-booking app built for the I
 - SQLite persistence, unique event codes, atomic booking/cancellation transactions, and a seed command for local demo data.
 - Integration tests for authentication, access control, event searches, inventory, booking totals, and cancellation rules.
 
+## Live application
+
+The deployed application is available at [Elsewhere on Render](https://event-ticket-booking-qpdh.onrender.com).
+
 ## Requirements
 
 - Node.js 22 or newer
